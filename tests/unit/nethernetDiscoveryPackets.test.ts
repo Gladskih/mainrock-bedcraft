@@ -46,7 +46,8 @@ const encodeMinecraftLanResponsePacket = (senderId: bigint, serverData: Omit<Net
   const responsePayload = Buffer.alloc(RESPONSE_HEX_LENGTH_BYTES + serverDataHex.length);
   responsePayload.writeUInt32LE(serverDataHex.length, 0);
   serverDataHex.copy(responsePayload, RESPONSE_HEX_LENGTH_BYTES);
-  const payloadLength = LENGTH_PREFIX_BYTES + PACKET_ID_BYTES + SENDER_ID_BYTES + PADDING_BYTES + responsePayload.length;
+  const payloadLength =
+    LENGTH_PREFIX_BYTES + PACKET_ID_BYTES + SENDER_ID_BYTES + PADDING_BYTES + responsePayload.length;
   const payload = Buffer.alloc(payloadLength);
   payload.writeUInt16LE(payloadLength, 0);
   payload.writeUInt16LE(RESPONSE_PACKET_ID, LENGTH_PREFIX_BYTES);
