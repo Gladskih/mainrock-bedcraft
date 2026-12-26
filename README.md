@@ -15,7 +15,7 @@ Modern Bedrock LAN hosted worlds use NetherNet (WebRTC over UDP `7551`) rather t
 ## Requirements
 
 - Windows 10/11
-- Node.js LTS (>= 20)
+- Node.js LTS (>= 22.12)
 
 ## Install
 
