@@ -3,7 +3,7 @@
 ## Prerequisites
 
 - Windows 10/11
-- Node.js LTS (>= 22.12)
+- Node.js 22.22.2+ or 24.15.0+ within those release lines, or Node.js 26+
 
 ## Setup
 
